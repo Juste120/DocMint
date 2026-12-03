@@ -63,7 +63,7 @@
 
     <!-- Runtime dependencies (see docs/adr and specs/001-v1-pdf-generation/research.md) -->
     <pebble.version>4.1.3</pebble.version>
-    <openhtmltopdf.version>1.1.117</openhtmltopdf.version>
+    <openhtmltopdf.version>1.2.0</openhtmltopdf.version>
     <pdfbox.version>3.0.8</pdfbox.version>
     <jsoup.version>1.24.1</jsoup.version>
     <zxing.version>3.5.4</zxing.version>
