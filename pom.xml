@@ -67,7 +67,7 @@
     <pdfbox.version>3.0.8</pdfbox.version>
     <jsoup.version>1.24.1</jsoup.version>
     <zxing.version>3.5.4</zxing.version>
-    <poi.version>6.0.0</poi.version>
+    <poi.version>6.0.1</poi.version>
     <bouncycastle.version>1.87</bouncycastle.version>
     <slf4j.version>2.0.20</slf4j.version>
     <spring-boot.version>4.2.0</spring-boot.version>
